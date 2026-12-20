@@ -1,0 +1,220 @@
+{
+    "None":{
+        "Information": "Here for easier use, so that users may add their species in manually on their character sheet."
+    },
+    "Human":{
+        "Ability Modifiers":"None. Humans are wide spread across the galaxy, and each with their own strengths and weaknesses.",
+        "Size":"As Medium creatures, Humans have no special bonuses or penalties due to their size.",
+        "Speed":"Humans have a base speed of 6 squares.",
+        "Bonus Feats": "Humans gain one bonus Feat at 1st level.",
+        "Bonus Trained Skills": "Humans are versatile and accomplished at many tasks. A Human character chooses one additional Trained Skill at 1st level. The Skill must be chosen from the character's list of Class Skills.",
+        "Languages": "All Humans can speak, read, and write Basic."
+    },
+    "Bothan":{
+        "Ability Modifiers":"All Bothans receive a +2 bonus to their Dexterity, but suffer a -2 penalty to their Constitution. Bothans are agile but not particularly resilient.",
+        "Size":"As Medium creatures, Bothans have no special bonuses or penalties due to their size.",
+        "Speed":"Bothans have a base speed of 6 squares.",
+        "Bonus Feats": "Bothans are natural spies and investigators. A Bothan with Gather Information as a Trained Skill gains Skill Focus (Gather Information) as a bonus Feat.",
+        "Bonus Defenses": "Iron Will\nBothans have above-average willpower and gain a +2 Species bonus to their Will Defense.",
+        "Languages": "All Bothans can speak, read, and write both Basic and Bothese"
+    },
+    "Cerean":{
+        "Ability Modifiers":"Cereans have a +2 bonus to both their Intelligence and their Wisdom, but suffer a -2 penalty to their Dexterity. Cereans are bright and intuitive but less coordinated than most other species.",
+        "Size":"As Medium creatures, Cereans have no special bonuses or penalties due to their size.",
+        "Speed":"Cerean have a base speed of 6 squares.",
+        "Bonus Feats":"Conditional Bonus Feat: A Cerean with Initiative as a Trained Skill gains Skill Focus (Initiative) as a bonus Feat.\n\nIntuitive Initiative: Despite their general lack of coordination, Cereans' reaction speed is superior to that of most other Species. A Cerean may choose to reroll any Initiative check, but the result of the reroll must be accepted, even if it is worse.",
+        "Languages":"All Cereans can speak, read, and write both Basic and Cerean."
+    },
+    "Duros":{
+        "Ability Modifiers":"Duros have a +2 bonus to both Dexterity and Intelligence, and suffer a -2 penalty to Constitution. Duros are agile in mind and body but they aren't physically hardy people.",
+        "Size":"As medium creatures, Duros have no special bonuses or penalties due to their size.",
+        "Speed":"Duros have a base speed of 6 squares.",
+        "Bonus Feats":"Expert Pilot: As natural spacers, a Duros may choose to reroll any Pilot check, but the result of the reroll must be accepted even if it is worse.",
+        "Languages":"ll Duros can speak, read, and write both Basic and Durese."
+    },
+    "Ewok":{
+        "Ability Modifiers":"All Ewoks receive a +2 bonus to their Dexterity, but suffer a -2 penalty to their Strength. Ewoks are very agile but somewhat weak.",
+        "Size":"As Small creatures, Ewoks gain a +1 size bonus to their Reflex Defense and a +5 size bonus on Stealth checks. However, their lifting and carrying limits are three-quarters of those of Medium characters.",
+        "Speed":"Ewoks have a base speed of 4 squares.",
+        "Bonus Feats":"Conditional Bonus Feat: Ewoks are skilled foragers. An Ewok with Survival as a Trained Skill gains Skill Focus (Survival) as a bonus Feat.\n\nPrimitive: Ewoks do not gain Weapon Proficiency (Heavy Weapons), Weapon Proficiency (Pistols), or Weapon Proficiency (Rifles) as starting Feats at first level, even if their Class normally grants them.\n\nScent: Ewoks have a keen sense of smell. At close range (within 10 squares), Ewoks ignore Concealment and Cover for purposes of Perception checks, and take no penalty from poor visibility while Tracking.\n\nSneaky: An Ewok may choose to reroll any Stealth check, but the result of the reroll must be accepted even if it is worse.",
+        "Bonus Defenses":"",
+        "Languages":"All Ewoks can speak Ewokese. They have no written form of their language."
+    },
+    "Gamorrean":{
+        "Ability Modifiers":"Gamorreans have a +2 bonus to Strength, but suffer a -2 penalty to both their Dexterity and Intelligence. Gamorreans possess greater physical power, but have limited agility and intelligence.",
+        "Size":"As Medium creatures, Gamorreans have no special bonuses or penalties due to their size.",
+        "Speed":"Gamorreans have a base speed of 6 squares.",
+        "Bonus Feats":"Gamorreans gain Improved Damage Threshold as a bonus Feat.\nWeapon Familiarity (Arg'garok): Gamorreans treat the Arg'garok as an Advanced Melee Weapon, instead of an Exotic Weapons (Melee).",
+        "Bonus Defenses":"Gamorreans gain a +2 Species bonus to their Fortitude Defense, accounting for their great physical resistance.",
+        "Languages":"Gamorreans can learn to understand, read, and write (but not speak) other Languages.\nAll Gamorreans can speak Gamorrean. They have no written version of the language. In addition, all Gamorreans understand, read, and write (but not speak) Basic."
+    },
+    "Gungan":{
+        "Ability Modifiers":"Gungans have a natural +2 bonus to their Dexterity, but suffer -2 penalties to their Intelligence and Charisma. Gungans are agile, but aren't particularly witty or astute.",
+        "Size":"As Medium creatures, Gungans have no special bonuses or penalties due to their size.",
+        "Speed":"Gungans have a base speed of 6 squares. They also have a swim speed of 4 squares.",
+        "Bonus Feats":"Expert Swimmer: A Gungan may choose to reroll any Swim check, but the result of the reroll must be accepted even if it is worse. In addition, a Gungan may choose to Take 10 on Swim checks even when distracted or threatened.\n\nHold Breath: Gungans are at home either in air or in water. A Gungan can hold his or her breath for a number of rounds equal to 25 times their Constitution score before they need to make Endurance checks to hold their breath.\n\nLow-Light Vision: Gungans ignore Concealment (but not Total Concealment) from darkness.\n\nWeapon Familiarity: Gungans treat the Atlatl, Cesta, and Electropole as Simple Weapons (Melee) instead of Exotic Weapons (Melee).",
+        "Bonus Defenses":"Gungans gain a +2 Species bonus to their Reflex Defense, accounting for their uncanny ability to avoid danger.",
+        "Languages":"All Gungans can speak, read, and write both Basic and Gunganese."
+    },
+    "Ithorian":{
+        "Ability Modifiers":"All Ithorians receive a +2 bonus to both their Wisdom and Charisma, but suffer a -2 penalty to their Dexterity. Ithorians are wise and deliberate thinkers, whose personable nature allows them to get along well with others, but they are not agile.",
+        "Size":"As Medium creatures, Ithorians have no special bonuses or penalties due to their size.",
+        "Speed":"Ithorians have a base speed of 6 squares.",
+        "Bonus Feats":"Bellow - Standard Action attack - Check Rulebook for further info.\n\nSurvival Instinct: An Ithorian may choose to reroll any Survival check, but the result of the reroll must be accepted, even if it is worse.\n\nConditional Bonus Feat: Ithorians like to maintain close ties with nature. An Ithorian with Knowledge (Life Sciences) as a Trained Skill gains Skill Focus (Knowledge (Life Sciences)) as a bonus Feat.",
+        "Bonus Defenses":"Ithorians have above-average willpower and gain a +2 Species bonus to their Will Defense.",
+        "Languages":"All Ithorians can speak, read, and write Basic and Ithorese."
+    },
+    "Kel Dor":{
+        "Ability Modifiers":"All Kel Dor receive a +2 bonus to both their Dexterity and Wisdom, but suffer a -2 penalty to their Constitution. Kel Dor are quick and wise, but they suffer from weaker constitutions than others.",
+        "Size":"As Medium creatures, Kel Dor have no special bonuses or penalties due to their size.",
+        "Speed":"Kel Dor have a base speed of 6 squares.",
+        "Bonus Feats":"Keen Force Sense: Kel Dor may choose to reroll any Use the Force check made to Search Your Feelings or Sense Force, keeping the better of the two results.\n\nLow-Light Vision: Kel Dor ignore Concealment (but not Total Concealment) from darkness.\n\nSpecial Equipment: Kel Dor suffer limitations outside their native atmosphere. Without protective goggles, a Kel Dor is considered Blind. Without an Antiox Breath Mask, a Kel Dor begins to Suffocate. A replacement mask costs 2,000 credits (500 on Dorin), and a year's supply of filters costs 200 credits (50 on Dorin). Kel Dor characters begin play with these items at no cost.\nAn Antiox Breath Mask is poisonous to other Species.",
+        "Languages":"All Kel Dor can speak, read, and write both Basic and Kel Dor."
+    },
+    "Mon Calamari":{
+        "Ability Modifiers":"",
+        "Size":"As Medium creatures, Mon Calamari have no special bonuses or penalties due to their size.",
+        "Speed":"Mon Calamari have a base speed of 6 squares. They also have a swim speed of 4 squares.",
+        "Bonus Feats":"Breathe Underwater: As amphibious creatures, Mon Calamari can't drown in water.\n\nConditional Bonus Feat: Keenly perceptive, a Mon Calamari with Perception as a Trained Skill gains Skill Focus (Perception) as a bonus Feat.\n\nExpert Swimmer: A Mon Calamari may choose to reroll any Swim check, but the result of the reroll must be accepted, even if it is worse. In addition, a Mon Calamari may choose to Take 10 on Swim checks, even when distracted or threatened.\n\nLow-Light Vision: Mon Calamari ignore Concealment (but not Total Concealment) from darkness.",
+        "Languages":"All Mon Calamari can speak, read, and write both Basic and Mon Calamarian."
+    },
+    "Quarren":{
+        "Ability Modifiers":"Quarren receive a +2 bonus to their Constitution, but take -2 penalties to both Wisdom and Charisma. Quarren are extremely resilient and physically tough, though they tend toward deficiencies in wisdom and social graces.",
+        "Size":"As Medium creatures, Quarren have no special bonuses or penalties due to their size.",
+        "Speed":"Quarren have a base speed of 6 squares. They also have a swim speed of 4 squares.",
+        "Bonus Feats":"Breathe Underwater: As amphibious creatures, Quarren can't drown in water.\n\nConditional Bonus Feat: Adept traders and negotiators, Quarren with Persuasion as a Trained Skill gains Skill Focus (Persuasion) as a bonus Feat.\n\nExpert Swimmer: A Quarren may choose to reroll any Swim check, but the result of the reroll must be accepted, even if it is worse. In addition, a Quarren may choose to Take 10 on Swim checks, even when distracted or threatened.\n\nLow-Light Vision: Quarren ignore Concealment (but not Total Concealment) from darkness.",
+        "Languages":"All Quarren can speak, read, and write both Basic and Quarrenese."
+    },
+    "Rodian":{
+        "Ability Modifiers":"All Rodians receive a +2 bonus to Dexterity, but they suffer -2 penalties to both their Wisdom and Charisma. Rodians are quick and well coordinated, but often act before thinking things through, and are often rude and try to bully others.",
+        "Size":"As Medium creatures, Rodians have no special bonuses or penalties due to their size.",
+        "Speed":"Rodians have a base speed of 6 squares.",
+        "Bonus Feats":"Conditional Bonus Feat: Rodians are taught how to track and survive in the wilderness of Rodia from a very young age. A Rodian with Survival as a Trained Skill gains Skill Focus (Survival) as a bonus Feat.\n\nHeightened Awareness: A Rodian may choose to reroll any Perception check, but the result of the reroll must be accepted even if it is worse.\n\nLow-Light Vision: Rodians ignore Concealment (but not Total Concealment) from darkness.",
+        "Languages":"All Rodians can speak, read, and write both Basic and Rodese."
+    },
+    "Sullustan":{
+        "Ability Modifiers":"Sullustans receive a +2 bonus to their Dexterity, but suffer a -2 penalty to their Constitution. Sullustans are quick, agile, and good with ranged weapons, but they are not as hardy as other Species.",
+        "Size":"As Medium creatures, Sullustans have no special bonuses or penalties due to their size.",
+        "Speed":"Sullustans have a base speed of 6 squares.",
+        "Bonus Feats":"Darkvision: Sullustans ignore Concealment (including Total Concealment) from darkness. However, they cannot perceive colors in total darkness.\n\nExpert Climber: Sullustans are adept at climbing in their underground homes. A Sullustan may choose to Take 10 on Climb checks even when distracted or threatened.\n\nHeightened Awareness: A Sullustan may choose to reroll any Perception check, but the result of the reroll must be accepted, even if it is worse.",
+        "Languages":"All Sullustans can speak, read, and write both Basic and Sullustese."
+    },
+    "Trandoshan":{
+        "Ability Modifiers":" All Trandoshans receive a +2 bonus to their Strength, but suffer a -2 penalty to their Dexterity. Trandoshans are powerful but lack agility.",
+        "Size":"As Medium creatures, Trandoshans have no special bonuses or penalties due to their size.",
+        "Speed":"Trandoshans have a base speed of 6 squares.",
+        "Bonus Feats":"Bonus Feat: Rugged and resilient, Trandoshans receive the Toughness feat at 1st level as a bonus Feat.\n\nDarkvision: Trandoshans ignore Concealment (including Total Concealment) from darkness. However, they cannot perceive colors in total darkness.\n\nLimb Regeneration: A Trandoshan regrows a lost limb in 1d10 days. At the end of that time, all Persistent Conditions associated with the loss of the limb are removed.",
+        "Bonus Defenses":"Trandoshans have thick scales that provide a +1 Natural Armor bonus to their Reflex Defense. A Natural Armor bonus stacks with an Armor bonus.",
+        "Languages":"All Trandoshans can speak, read, and write both Basic and Dosh."
+    },
+    "Twi'lek":{
+        "Ability Modifiers":"All Twi'leks receive a +2 bonus to their Charisma, but suffer a -2 penalty to their Wisdom. Twi'leks make convincing diplomats, but are relatively weak-willed.",
+        "Size":"As Medium creatures, Twi'leks have no special modifiers due to their size.",
+        "Speed":"Twi'leks have a base speed of 6 squares.",
+        "Bonus Feats":"Deceptive: Naturally gifted at manipulation, a Twi'lek may choose to reroll any Deception check, but the result of the reroll must be accepted, even if it is worse.\n\nLow-Light Vision: Twi'leks ignore Concealment (but not Total Concealment) from darkness.",
+        "Bonus Defenses":"Twi'leks gain a +2 Species bonus to their Fortitude Defense. Twi'leks have great health with a natural resistance to toxins and illnesses.",
+        "Languages":"All Twi'leks can speak, read, and write both Basic and Ryl."
+    },
+    "Wookiee":{
+        "Ability Modifiers":"All Wookiees receive a +4 bonus to their Strength, and +2 bonus to their Constitution, but suffer -2 penalties to their Dexterity, Wisdom, and Charisma. Wookiees are powerful and hardy, but they aren't agile, tend to be impulsive, and have little patience for diplomacy.",
+        "Size":"As Medium creatures, Wookiees have no special bonuses or penalties due to their size.",
+        "Speed":"Wookiees have a base speed of 6 squares.",
+        "Bonus Feats":"Expert Climber: Wookiees are great climbers and may choose to Take 10 on Climb checks, even when distracted or threatened.\n\nExtraordinary Recuperation: A Wookiee regains Hit Points at double the normal rate (see Natural Healing).\n\nIntimidating Presence: Known to pull off the ears of Gundarks, Wookiees may choose to reroll any Persuasion check made to Intimidate others, but the result of the reroll must be accepted, even if it is worse.\n\nNatively Phonetic: Wookiees can learn to understand, read, and write (but not speak) other Languages.\n\nRage: Once per day, a Wookiee can fly into a Rage as a Swift Action. \nWhile Raging, the Wookiee temporarily gains a +2 Rage bonus on melee attack rolls and melee damage rolls, but cannot use Skills that require patience and concentration, such as Mechanics, Stealth, or Use the Force.\nA fit of Rage lasts for a number of rounds equal to 5 + the Wookiee's Constitution modifier.\nAt the end of its Rage, the Wookiee moves -1 Persistent step along the Condition Track. The penalties imposed by this Persistent Condition persist until the Wookiee takes at least 10 minutes to recuperate, during which time the Wookiee can't engage in any strenuous activity.\n\nWeapon Familiarity (Bowcaster and Ryyk Blade): Wookiees treat the Bowcaster as a Rifle instead of an Exotic Weapon (Ranged). They additionally treat the Ryyk Blade as an Advanced Melee Weapon instead of an Exotic Weapon (Melee).",
+        "Bonus Defenses":"",
+        "Languages":"All Wookiees can speak Shyriiwook and understand Basic."
+    },
+    "Zabrak":{
+        "Ability Modifiers":"Zabrak have no Ability Score adjustments.",
+        "Size":"As Medium creatures, Zabrak have no special bonuses or penalties due to their size.",
+        "Speed":"Zabrak have a base speed of 6 squares.",
+        "Bonus Feats":"Heightened Awareness: Having strong survival instincts and quick reactions, a Zabrak may choose to reroll any Perception check, but the result of the reroll must be accepted, even if it is worse.",
+        "Bonus Defenses":"Adapted to a very tough and trying environment, Zabrak gain a +1 Species bonus to all their Defenses.",
+        "Languages":"All Zabrak can speak, read, and write both Basic and Zabrak."
+    },
+    "Arkanian":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Cathar":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Draethos":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Feeorin":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Khil":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Sith (Kissai)":{
+        "Ability Modifiers":"All Kissai receive a +2 bonus to their Charisma, but suffer a -2 penalty to their Wisdom. Kissai are charming and pleasant, but their devotion to The Sith blinds them to the suffering that follows.",
+        "Size":"As medium creatures, Kissai have no special bonuses or penalties due to their size.",
+        "Speed":"Kissai have a base speed of 6 squares.",
+        "Bonus Feats":"Inspired: Kissai make the best use of any inspiration or information provided to them. Whenever a Kissai receives a morale or insight bonus from any source, the bonus increases by +1.\n\nWarrior's Awareness: Kissai grow up in a violent and warlike society, so they constantly watch for threats. Once per encounter as a Reaction, a Kissai can gain the benefit of the Uncanny Dodge I and Uncanny Dodge II Talents until the beginning of the Kissai's next turn.\n\nWeapon Familiarity: Kissai treat the Massassi Lanvarok as a Simple Weapon (Ranged) instead of an Exotic Weapon (Ranged).",
+        "Languages":"All Kissai can speak, read, and write both Basic and Sith."
+    },
+    "Sith (Massassi)":{
+        "Ability Modifiers":"All Massassi receive a +4 bonus to their Strength, but suffer -2 penalties to their Intelligence, Wisdom, and Charisma. Massassi are brawny and powerful, but lack the patience and mental strength of their Kissai cousins.",
+        "Size":"As medium creatures, Massassi have no special bonuses or penalties due to their size.",
+        "Speed":"Massassi have a base speed of 6 squares.",
+        "Bonus Feats":"Conditional Bonus Feat: Massassi are skilled trackers. A Massassi with Survival as a Trained Skill gains Skill Focus (Survival) as a bonus Feat.\n\nDuty Bound: Once per encounter when a Massassi receives a morale bonus of any kind from any source, the Massassi gains Bonus Hit Points equal to 4 x the Massassi's Character Level until the end of the encounter.\n\nPrimitive: Massassi do not gain Weapon Proficiency (Heavy Weapons), Weapon Proficiency (Pistols), or Weapon Proficiency (Rifles) as starting Feats at first level, even if their Class normally grants them.\n\nWarrior's Awareness: Massassi grow up in a violent and warlike society, so they constantly watch for threats. Once per encounter as a Reaction, a Massassi can gain the benefit of the Uncanny Dodge I and Uncanny Dodge II Talents until the beginning of the Massassi's next turn.\n\nWeapon Familiarity: Massassi treat the Massassi Lanvarok as a Simple Weapon (Ranged) instead of an Exotic Weapon (Ranged).",
+        "Languages":"All Massassi can speak Sith. Massassi with an Intelligence score of 12 or higher can automatically read and write Sith as well."
+    },
+    "Miraluka":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Rakata":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Selkath":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    },
+    "Snivvian":{
+        "Ability Modifiers":"",
+        "Size":"",
+        "Speed":"",
+        "Bonus Feats":"",
+        "Bonus Defenses":"",
+        "Languages":""
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "None":{
+        "Speed":6,
+        "Languages":["Basic"]
+    },
+    "Human":{
+        "Speed":6,
+        "BonusFeats":1,
+        "BonusSkills":1,
+        "Languages":["Basic"]
+    },
+    "Bothan":{
+        "StatModifiers":{"Dexterity":2, "Constitution":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":0,"ref":0,"will":2},
+        "Feats": ["Skill Focus [Gather Information]"],
+        "Languages":["Basic", "Bothese"]
+    },
+    "Cerean":{
+        "StatModifiers":{"Intelligence":2, "Wisdom": 2, "Dexterity": -2},
+        "Speed":6,
+        "Feats": ["Skill Focus [Initiative]", "Intuitive Initiative"],
+        "Languages":["Basic", "Cerean"]
+    },
+    "Duros":{
+        "StatModifiers":{"Intelligence":2, "Constitution": -2, "Dexterity": 2},
+        "Speed":6,
+        "Feats": ["Expert Pilot"],
+        "Languages":["Basic", "Durese"]
+    },
+    "Ewok":{
+        "StatModifiers":{"Intelligence":2, "Constitution": -2, "Dexterity": 2},
+        "Speed":4,
+        "Feats": ["Skill Focus [Survival]", "Primitive", "Scent", "Sneaky"],
+        "Languages":["Ewokese"]
+    },
+    "Gamorrean":{
+        "StatModifiers":{"Strength":2, "Dexterity": -2, "Intelligence":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":2,"ref":0,"will":0},
+        "Feats": ["Improved Damage Threshold","Primitive", "Weapon Familiarity (Arg'garok)"],
+        "Languages":["Gamorrean"]
+    },
+    "Gungan":{
+        "StatModifiers":{"Intelligence":-2, "Charisma": -2, "Dexterity": 2},
+        "Speed":"6 Swim(4)",
+        "DefenseBonuses":{"fort":0,"ref":2,"will":0},
+        "Feats": ["Low-Light Vision", "Hold Breath", "Expert Swimmer", "Weapon Familiarity (Atlatl)"],
+        "Languages":["Ewokese"]
+    },
+    "Ithorian":{
+        "StatModifiers":{"Wisdom":2, "Charisma": 2, "Dexterity":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":0,"ref":0,"will":2},
+        "Feats": ["Skill Focus [Knowledge (Life Sciences)]", "Survival Instinct", "Bellow"],
+        "Languages":["Basic", "Ithorese"]
+    },
+    "Kel Dor":{
+        "StatModifiers":{"Dexterity":2, "Wisdom": 2, "Constitution":-2},
+        "Speed":6,
+        "Feats": ["Low-Light Vision", "Keen Force Sense"],
+        "Languages":["Basic", "Kel Dor"]
+    },
+    "Mon Calamari":{
+        "StatModifiers":{"Intelligence":2, "Wisdom": 2, "Constitution":-2},
+        "Speed":"6 Swim(4)",
+        "Feats": ["Breath Underwater","Skill Focus [Perception]","Expert Swimmer","Low-Light Vision"],
+        "Languages":["Basic", "Mon Calamarian"]
+    },
+    "Quarren":{
+        "StatModifiers":{"Constitution":2, "Wisdom": -2, "Charisma":-2},
+        "Speed":"6 Swim(4)",
+        "Feats": ["Breath Underwater","Skill Focus [Persuasion]","Expert Swimmer","Low-Light Vision"],
+        "Languages":["Basic", "Mon Calamarian"]
+    },
+    "Rodian":{
+        "StatModifiers":{"Dexterity":2, "Wisdom": -2, "Charisma":-2},
+        "Speed":6,
+        "Feats": ["Skill Focus [Survival]","Heightened Awareness","Low-Light Vision"],
+        "Languages":["Basic", "Rodese"]
+    },
+    "Sullustan":{
+        "StatModifiers":{"Dexterity":2, "Constitution":-2},
+        "Speed":6,
+        "Feats": ["Darkvision", "Expert Climber", "Heightened Awareness"],
+        "Languages":["Basic", "Sullustese"]
+    },
+    "Trandoshan":{
+        "StatModifiers":{"Strength":2, "Dexterity":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":0,"ref":1,"will":0},
+        "Feats": ["Toughness", "Darkvision", "Limb Regeneration"],
+        "Languages":["Basic", "Dosh"]
+    },
+    "Twi'lek":{
+        "StatModifiers":{"Charisma":2, "Wisdom":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":2,"ref":0,"will":0},
+        "Feats": ["Low-Light Vision", "Deceptive"],
+        "Languages":["Basic", "Ryl"]
+    },
+    "Wookiee":{
+        "StatModifiers":{"Strength":4,"Constitution":2,"Dexterity":-2,"Wisdom":-2,"Charisma":-2},
+        "Speed":6,
+        "Feats": ["Expert Climber", "Extraordinary Recuperation","Intimidating Presence","Rage","Weapon Familiarity (Bowcaster)","Weapon Familiarity (Ryyk Blade)"],
+        "Languages":["Basic", "Shyriiwook"]
+    },
+    "Zabrak":{
+        "StatModifiers":{},
+        "Speed":6,
+        "DefenseBonuses":{"fort":1,"ref":1,"will":1},
+        "Feats": ["Heightened Awareness"],
+        "Languages":["Basic", "Zabrak"]
+    },
+    "Sith (Kissai)":{
+        "StatModifiers":{"Charisma":2,"Wisdom":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":0,"ref":0,"will":0},
+        "Feats": ["Inspired","Warrior's Awareness","Weapon Familiarity (Massassi Lanvarok)"],
+        "Languages":["Basic", "Sith"]
+    },
+    "Sith (Massassi)":{
+        "StatModifiers":{"Strength":4,"Intelligence":-2,"Wisdom":-2,"Charisma":-2},
+        "Speed":6,
+        "DefenseBonuses":{"fort":0,"ref":0,"will":0},
+        "Feats": ["Skill Focus [Survival]","Duty Bound","Primitive","Warrior's Awareness","Weapon Familiarity (Massassi Lanvarok)"],
+        "Languages":["Sith"]
+    }
+}

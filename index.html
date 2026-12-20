@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+        <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+        <script src="script.js" type="module"></script>
+    </head>
+    <body>
+        <div id="character-creator">
+            <div class="character-information">
+                <div class="cc-section">
+                    <p class="stat-name">Name</p>
+                    <input type="text" id="name" value="None">
+                </div>
+                <div class="cc-section">
+                    <p class="stat-name">Age</p>
+                    <select id="ages">
+                    </select>
+                </div>
+                <div class="cc-section">
+                    <p class="stat-name">Gender</p>
+                    <select id="gender">
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <div class="cc-section">
+                    <p class="stat-name">Class</p>
+                    <select id="classes">
+                    </select>
+                </div>
+                <div class="cc-section">
+                    <p class="stat-name">Species</p>
+                    <select id="species">
+                    </select>
+                </div>
+                <div class="feat-section">
+                    <!-- <div class="total-feat-points cc-section">
+                        <p class="stat-name">Remaining Feats</p>
+                        <span class="value">0</span>
+                    </div> -->
+                    <div class="cc-section">
+                        <p class="stat-name">Feats</p>
+                        <!-- <button id="add-feat">Add Feat+</button> -->
+                    </div>
+                    <p id="feats-list"></p>
+                </div>
+            </div>
+                <div class="stats-section">
+                    <div class="total-points">
+                        <p class="stat-name">Remaining Points</p>
+                        <span class="value">30</span>
+                    </div>
+                </div>
+            <div class="secondary-stats">
+                <div class="hp-container">
+                    <span>Hit Points:</span>
+                    <span class="value">29</span>
+                </div>
+                <div class="defense-bonuses cc-section">
+                <div>
+                    <span>Fort:</span>
+                    <span class="value">11</span>
+                </div>
+                <div>
+                    <span>Ref:</span>
+                    <span class="value">10</span>
+                </div>
+                <div class="">
+                    <span>Will:</span>
+                    <span class="value">11</span>
+                </div>
+            </div>  
+            </div>  
+            <div class="skills-section">
+                <div class="total-skill-points">
+                    <p class="stat-name">Remaining Skills</p>
+                    <span class="value">1</span>
+                </div>
+            </div>
+            <div>
+                <button id="download">Download  Character Sheet</button>
+            </div>
+        </div>
+    </body>
+    <template id="stat_container">
+        <div class="stat-container">
+            <p class="stat-name"></p>
+        </div>
+    </template>
+    <template id="numeric_controls">
+        <div class="numeric-controls">
+            <button class="stat-minus">&minus;</button>
+            <span class="value"></span>
+            <button class="stat-plus">+</button>
+            <span class="second-value" hidden>-1</span>
+        </div>
+    </template>
+    <template id="skill_container">
+        <div class="skill-container" data-character-class="" data-character-feats="">
+            <p class="stat-name"><span></span><span></span></p>
+            <div class="tag-controls">
+                <input type="checkbox">
+                <span class="value">-1</span>
+            </div>
+        </div>
+    </template>
+    <template id="class_selection">
+        <div class="selector-container">
+            <div class="bg-darken">
+            </div>
+            <div class="selector-menu">
+                <h2 class="menu-title"></h2>
+                <div class="selector-body">
+                    <button class="selector-left-btn"></button>
+                    <div class="selector-info">
+
+                    </div>
+                    <button class="selector-right-btn"></button>
+                </div>
+                <div class="selector-actions">
+                    <button class="selector-exit">Exit</button>
+                    <button class="selector-confirm">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </template>
+</html>

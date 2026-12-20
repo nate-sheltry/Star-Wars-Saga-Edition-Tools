@@ -1,0 +1,37 @@
+{
+    "Jedi":{
+        "Abilities":"A Jedi should be gifted in all Abilities, but Wisdom and Charisma are the most important. Strength and Dexterity are also useful.",
+        "Feats": "Force Sensitivity, Weapon Proficiency (Lightsabers, Simple Weapons)",
+        "Credits":"3d4 x 100",
+        "Hit Points":"Jedi begin play at 1st level with a number of Hit Points equal to 30 + Constitution modifier. At each level after 1st, Jedi gain 1d10 Hit Points + their Constitution modifier.",
+        "Defense Bonuses":"At 1st level, a Jedi gains a +1 Class bonus to their Fortitude Defense, Reflex Defense, and Will Defense."
+    },
+    "Noble":{
+        "Abilities":"Charisma is undoubtedly the Noble's most important Ability Score, as the Noble's skill at interacting with others and projecting a sense of confidence are crucial for their success. Wisdom and Intelligence are also significant for their related Skills.",
+        "Feats":"Linguist (must have the prerequisite Intelligence of 13), Weapon Proficiency (Pistols, Simple Weapons)",
+        "Credits":"3d4 x 400",
+        "Hit Points":"Nobles begin play at 1st level with a number of Hit Points equal to 18 + Constitution modifier. At each level after 1st, Nobles gain 1d6 Hit Points + their Constitution modifier.",
+        "Defense Bonuses":"At 1st level, a Noble gains a +1 Class bonus to their Reflex Defense and a +2 Class bonus to their Will Defense."
+    },
+    "Scoundrel":{
+        "Abilities":"Dexterity and Intelligence are the Scoundrel's most important Ability Scores, because they must have quick reflexes and a sharp wit to survive. Charisma is important for talking one's way out of trouble, and Wisdom is useful for spotting trouble before it finds the Scoundrel.",
+        "Feats":"Point-Blank Shot, Weapon Proficiency (Pistols, Simple Weapons)",
+        "Credits":"3d4 x 250",
+        "Hit Points":"Scoundrels begin play at 1st level with a number of Hit Points equal to 18 + Constitution modifier. At each level after 1st, Scoundrels gain 1d6 Hit Points + their Constitution modifier.",
+        "Defense Bonuses":"At 1st level, a Scoundrel gains a +2 Class bonus to their Reflex Defense and a +1 Class bonus to their Will Defense."
+    },
+    "Scout":{
+        "Abilities":"Most of the Scout's key Skills rely on Dexterity, Intelligence, and Wisdom. Strength is also useful for the Scout Trained in athletic abilities.",
+        "Feats":"Shake It Off (must have the prerequisite Constitution of 13 and be Trained in Endurance), Weapon Proficiency (Pistols, Rifles, Simple Weapons)",
+        "Credits":"3d4 x 250",
+        "Hit Points":"Scouts begin play at 1st level with a number of Hit Points equal to 24 + Constitution modifier. At each level after 1st, Scouts gain 1d8 Hit Points + their Constitution modifier.",
+        "Defense Bonuses":"At 1st level, a Scout gains a +1 Class bonus to their Fortitude Defense and a +2 Class bonus to their Reflex Defense."
+    },
+    "Soldier":{
+        "Abilities":"Since most combat in the Star Wars universe uses blasters and other ranged weapons, Dexterity is the Soldier's most important Ability Score, followed closely by Constitution and Strength. Don't underestimate the importance of Intelligence and Wisdom, however, since many of a Soldier's useful Skills are based on these abilities.",
+        "Feats":"Armor Proficiency (Light, Medium), Weapon Proficiency (Pistols, Rifles, Simple Weapons)",
+        "Credits":"3d4 x 250",
+        "Hit Points":"Soldiers begin play at 1st level with a number of Hit Points equal to 30 + Constitution modifier. At each level after 1st, Soldiers gain 1d10 Hit Points + their Constitution modifier.",
+        "Defense Bonuses":"At 1st level, a Soldier gains a +1 Class bonus to their Reflex Defense and a +2 Class bonus to their Fortitude Defense."
+    }
+}
