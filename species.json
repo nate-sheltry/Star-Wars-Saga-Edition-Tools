@@ -7,6 +7,7 @@
         "Speed":6,
         "BonusFeats":1,
         "BonusSkills":1,
+        "Feats": ["Bonus Feat (Pick One)"],
         "Languages":["Basic"]
     },
     "Bothan":{

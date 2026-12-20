@@ -40,7 +40,6 @@ export class FeatManager{
     }
 
     Update(){
-        console.log(this.classFeats)
         for(let x of this.classFeats){if(x != undefined) x.apply();}
         for(let x of this.speciesFeats){x?.apply();}
         for(let x of this.otherFeats){x?.apply();}
@@ -97,7 +96,6 @@ export class FeatManager{
         let training = "Skill Training (";
         let string = "";
         for(const f of feats){
-            console.log(f)
             if(f.featId.includes("Skill Training")){
                 training += `${f.featId.replace("Skill Training [", "").replace("]", "")}, `
                 hasTraining = true;
@@ -218,7 +216,6 @@ export class FocusFeat extends SkillFeat{
         if(!this.applied){
             const skill = Character.Skills[this.skillId]
             if(skill.tagged){
-                console.log("focus it")
                 skill.skillFocus = true;
                 this.applied = true;
             }

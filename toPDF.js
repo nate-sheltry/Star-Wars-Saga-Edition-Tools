@@ -49,12 +49,16 @@ export async function fillPdf(){
     const form = pdfDoc.getForm();
     form.getTextField("topmostSubform[0].Page1[0].Name[0]").setText(Character.Name)
     form.getTextField("topmostSubform[0].Page1[0].Gender[0]").setText(Character.Gender)
-    form.getTextField("topmostSubform[0].Page1[0].Class[0]").setText(Character.Class.classId);
+    form.getTextField("topmostSubform[0].Page1[0].Class[0]").setText(`${Character.Class.classId} (${Character.Class.hitDie})`);
     form.getTextField("topmostSubform[0].Page1[0].Level[0]").setText("1");
     form.getTextField("topmostSubform[0].Page1[0].Species[0]").setText(Character.Species.speciesId);
     form.getTextField("topmostSubform[0].Page1[0].Age[0]").setText(document.querySelector("#ages").value);
     form.getTextField("topmostSubform[0].Page1[0].HitPoints[0]").setText(`${Character.Class.hitpoints()}`);
     form.getTextField("topmostSubform[0].Page1[0].Speed[0]").setText(`${Character.Species.speed}`);
+    form.getTextField("topmostSubform[0].Page1[0].ForcePoints[0]").setText(`${Character.Class.forcepoints()}`)
+    form.getTextField("topmostSubform[0].Page1[0].Initiative[0]").setText(`${Character.Skills[SKILLS.INITIATIVE].computeSkill()}`);
+    form.getTextField("topmostSubform[0].Page1[0].Perception[0]").setText(`${Character.Skills[SKILLS.PERCEPTION].computeSkill()}`);
+    form.getTextField("topmostSubform[0].Page1[0].BaseAttack[0]").setText(`${Character.Class.basicAttackBonus}`);
 
     form.getTextField("topmostSubform[0].Page1[0].Fortitude[0]").setText(`${Character.Class.fortitude()}`);
     form.getTextField("topmostSubform[0].Page1[0].LevelOrArmorFort[0]").setText(`1`);
@@ -105,12 +109,11 @@ export async function fillPdf(){
             field.setText(`+5`);
         }
         form.getTextField(SKILLS_TO_TOTAL_FIELDS_MAP[skill]).setText(`${Character.Skills[skill].computeSkill()}`)
-        console.log(skill)
     });
     form.getTextField("topmostSubform[0].Page2[0].Feats[0]").setText(Character.Feats.getFeatsString())
     form.getTextField("topmostSubform[0].Page2[0].Languages[0]").setText(Character.Species.languages.join(", "))
 
-    form.getTextField("topmostSubform[0].Page2[0].Credits[0]").setText(Character.Class.credits);
+    form.getTextField("topmostSubform[0].Page2[0].Credits[0]").setText(Character.Class.credits.replace(" ",""));
     form.updateFieldAppearances();
 
     const filled = await pdfDoc.save()
@@ -118,7 +121,7 @@ export async function fillPdf(){
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "Character_Sheet_Filled.pdf";
+    a.download = `Character_Sheet_Filled_${Character.Name}.pdf`;
     document.body.appendChild(a);
     a.click();
     a.remove();

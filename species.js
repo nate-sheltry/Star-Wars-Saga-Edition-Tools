@@ -32,7 +32,6 @@ export class Species{
             }
         });
         this.WorkingList = [...speciesSelector.querySelectorAll("option")].map(option => (option.value))
-        console.log(this.#SpeciesData);
     }
     constructor(speciesId){
         this.speciesId = speciesId;

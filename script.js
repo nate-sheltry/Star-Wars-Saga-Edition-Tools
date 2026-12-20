@@ -76,7 +76,6 @@ Class.initialize(hpEl, [...defenseElements]);
 Character.Feats = new FeatManager();
 Character.Class = new Class(CLASSES.JEDI);
 Character.Species = new Species(SPECIES.NONE);
-console.log(Character.Feats.getFeats())
 document.addEventListener('DOMContentLoaded', () => {
 
     const charCreator = document.getElementById("character-creator")
@@ -131,7 +130,6 @@ document.addEventListener('DOMContentLoaded', () => {
             title.textContent = indexedClasses[currentIndex]
             for (let k in Class.ClassData[indexedClasses[currentIndex]]){
                 const v = Class.ClassData[indexedClasses[currentIndex]][k]
-                console.log(k)
                 const header = document.createElement("h3")
                 header.textContent = k;
                 const paragraph = document.createElement("p")
@@ -191,7 +189,6 @@ document.addEventListener('DOMContentLoaded', () => {
             title.textContent = indexedSpecies[currentIndex]
             for (let k in Species.SpeciesInfo[indexedSpecies[currentIndex]]){
                 const v = Species.SpeciesInfo[indexedSpecies[currentIndex]][k]
-                console.log(k)
                 const header = document.createElement("h3")
                 header.textContent = k;
                 const paragraph = document.createElement("p")
@@ -248,7 +245,6 @@ document.addEventListener('DOMContentLoaded', () => {
     })
 
     const templates = [...document.getElementsByTagName("template")]
-    console.log(templates)
 
     STATS.forEach(stat => {
         const clone = templates.filter((el, ind, arr) => el.id == "stat_container")[0]
@@ -272,8 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         statsContainer.appendChild(clone)
     })
-    
-    console.log(Character.Stats)
+
     Skill.Initialize(document.querySelector(".total-skill-points .value"));
 
     SKILLS.forEach(skill => {
@@ -300,7 +295,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         skillsContainer.appendChild(clone);
     })
-    console.log(Character.Feats.getFeats())
 
     document.querySelector("#download").addEventListener("click", (e) =>{
         e.preventDefault();
@@ -308,7 +302,6 @@ document.addEventListener('DOMContentLoaded', () => {
             alert("Stats not fully allocated")
             return;
         }
-        console.log(Skill.CheckSkills());
         if (!Skill.CheckSkills()){
             alert("Skills not fully allocated")
             return;

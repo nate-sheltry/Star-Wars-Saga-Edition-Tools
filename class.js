@@ -55,6 +55,16 @@ export class Class{
         }
     }
 
+    static getBAB(classId){
+        switch(classId){
+            case CLASSES.JEDI:return 1;
+            case CLASSES.SCOUT:return 0;
+            case CLASSES.SCOUNDREL:return 0;
+            case CLASSES.NOBLE:return 0;
+            case CLASSES.SOLDIER:return 1;
+        }
+    }
+
     static getCredits(classId){
         switch(classId){
             case CLASSES.JEDI:return "3d4 x 100";
@@ -77,18 +87,12 @@ export class Class{
     }
     static getSkillBonus(classId){
         switch(classId){
-            case CLASSES.JEDI:
-                return 2;
-            case CLASSES.NOBLE:
-                return 6;
-            case CLASSES.SCOUNDREL:
-                return 4;
-            case CLASSES.SCOUT:
-                return 5;
-            case CLASSES.SOLDIER:
-                return 3;
-            default:
-                return 0;
+            case CLASSES.JEDI:return 2;
+            case CLASSES.NOBLE:return 6;
+            case CLASSES.SCOUNDREL:return 4;
+            case CLASSES.SCOUT:return 5;
+            case CLASSES.SOLDIER:return 3;
+            default:return 0;
         }
     }
     static getFortBonus(_classId){
@@ -120,6 +124,7 @@ export class Class{
 
     constructor(_classId){
         this.classId = _classId;
+        this.basicAttackBonus = Class.getBAB(_classId);
         this.hitDie = Class.getHitDie(_classId);
         this.hpBonus = Class.getHpBonus(_classId);
         this.fpBonus = Class.getFpBonus(_classId);
@@ -143,6 +148,9 @@ export class Class{
 
     hitpoints(){
         return this.hpBonus + Character.Stats[STATS.CONSTITUTION].Modifier();
+    }
+    forcepoints(){
+        return this.fpBonus;
     }
 
     fortitude(){
