@@ -320,7 +320,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         console.log(AsyncData)
         function addListeners(el, header, desc){
-            el.addEventListener("pointerenter", (e) => {
+            el.addEventListener("mouseenter", (e) => {
                 document.querySelectorAll(".tooltip").forEach(t => t.remove());
                 const tooltip = templates.filter((el, ind, arr) => el.id == "tooltip-container")[0].content.cloneNode(true);
                 console.log(tooltip.children[0])
@@ -335,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 cont.style.top = `${e.clientY-20- rect.height}px`;
                 console.log(cont.style)
             })
-            el.addEventListener("pointerleave", (e) =>{
+            el.addEventListener("mouseleave", (e) =>{
                 document.querySelectorAll(".tooltip").forEach(t => t.remove());
             })
         }
