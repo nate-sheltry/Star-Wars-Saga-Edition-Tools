@@ -271,6 +271,24 @@ div:has(> #download) {
 .skills-section {
     border-bottom: var(--border);
 }
+.tooltip {
+    display:block;
+    opacity:1;
+    position: fixed;
+    background:var(--font-color);
+    width:24em;
+    height:fit-content;
+    border-radius:1em;
+    margin:0;
+    padding:0;
+}
+.tooltip > * {
+    color:var(--bg-color);
+    margin:0;
+    padding:0.5em;
+    visibility:visible;
+    height:fit-content;
+}
 @media screen and (width < 720px){
     body {
         background-color:var(--bg-color);
@@ -368,22 +386,4 @@ div:has(> #download) {
         opacity:1;
         border:0px;
     }
-}
-.tooltip {
-    display:block;
-    opacity:1;
-    position: fixed;
-    background:var(--font-color);
-    width:24em;
-    height:fit-content;
-    border-radius:1em;
-    margin:0;
-    padding:0;
-}
-.tooltip > * {
-    color:var(--bg-color);
-    margin:0;
-    padding:0.5em;
-    visibility:visible;
-    height:fit-content;
 }
