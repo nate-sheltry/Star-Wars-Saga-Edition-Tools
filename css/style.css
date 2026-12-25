@@ -287,6 +287,11 @@ div:has(> #download) {
     .secondary-stats > div:nth-child(1){
         margin: 0em auto 1rem auto;
     }
+    .tooltip {
+        opacity:1;
+        border:0px;
+        width:18em;
+    }
 }
 @media screen and (width >= 720px){
     #character-creator{
@@ -359,4 +364,26 @@ div:has(> #download) {
         margin:0;
         height:fit-content;
     }
+    .tooltip {
+        opacity:1;
+        border:0px;
+    }
+}
+.tooltip {
+    display:block;
+    opacity:1;
+    position: fixed;
+    background:var(--font-color);
+    width:24em;
+    height:fit-content;
+    border-radius:1em;
+    margin:0;
+    padding:0;
+}
+.tooltip > * {
+    color:var(--bg-color);
+    margin:0;
+    padding:0.5em;
+    visibility:visible;
+    height:fit-content;
 }

@@ -13,6 +13,9 @@ const increase_map = [
     {value: 15, increase:1},
     {value: 17, increase:1}
 ]
+const AsyncData = {
+    Tooltips: {}
+}
 
 const skill_class_map = {
     [SKILLS.ACROBATICS]:[CLASSES.JEDI, CLASSES.SCOUNDREL],
@@ -290,8 +293,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if(!Character.Skills[skill].classList.includes(Character.Class.classId) &&
             !Character.Feats.getFeats().some(v => Character.Skills[skill].featList.includes(v.featId))){
                 clone.children[0].classList.add("not-active")
-                console.log(skill)
-                console.log(Character.Feats)
         }
             
         clone.querySelector("input").checked = false;
@@ -312,4 +313,35 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         fillPdf();
     })
+    async function getToolTips(){
+        AsyncData.Tooltips = await fetch("./tooltips.json").then(response => {
+            if(!response.ok) return null
+            return response.json()
+        });
+        console.log(AsyncData)
+        function addListeners(el, header, desc){
+            el.addEventListener("pointerenter", (e) => {
+                document.querySelectorAll(".tooltip").forEach(t => t.remove());
+                const tooltip = templates.filter((el, ind, arr) => el.id == "tooltip-container")[0].content.cloneNode(true);
+                console.log(tooltip.children[0])
+                tooltip.querySelector("h4").textContent = header;
+                tooltip.querySelector("p").textContent = desc;
+                const cont = tooltip.children[0]
+                el.parentElement.parentElement.appendChild(tooltip);
+                const rect = cont.getBoundingClientRect();
+                console.log(rect)
+                const x = Math.max(10, (e.clientX + 20 <= e.clientWidth - rect.width) ? e.clientX + 20 : e.clientX - rect.width)
+                cont.style.left = `${x}px`
+                cont.style.top = `${e.clientY-20- rect.height}px`;
+                console.log(cont.style)
+            })
+            el.addEventListener("pointerleave", (e) =>{
+                document.querySelectorAll(".tooltip").forEach(t => t.remove());
+            })
+        }
+        addListeners(defenseElements[0].parentElement, "Fortitude", AsyncData.Tooltips["Fortitude"])
+        addListeners(defenseElements[1].parentElement, "Reflex", AsyncData.Tooltips["Reflex"])
+        addListeners(defenseElements[2].parentElement, "Will", AsyncData.Tooltips["Will"])
+    }
+    getToolTips();
 })

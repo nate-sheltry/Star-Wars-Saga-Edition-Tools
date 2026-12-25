@@ -32,7 +32,6 @@ export class Skill{
     Update(){
         const cont = this.value_element.parentElement.parentElement;
         if(!this.#isValidSkill(Character.Class.classId, Character.Feats.getFeats())){
-            console.log(this.skillId)
             if(!Character.Feats.getFeats().some(v => v.featId == Generate.SkillTrainingId(this.skillId))){
                 cont.classList.add("not-active")
                 this.untagSkill();
