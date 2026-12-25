@@ -288,8 +288,12 @@ document.addEventListener('DOMContentLoaded', () => {
         clone.children[0].dataset.characterClass = Character.Skills[skill].classList
         clone.children[0].dataset.characterFeats = Character.Skills[skill].featList
         if(!Character.Skills[skill].classList.includes(Character.Class.classId) &&
-            !Character.Feats.getFeats().some(v => Character.Skills[skill].featList.includes(v)))
-            clone.children[0].classList.add("not-active")
+            !Character.Feats.getFeats().some(v => Character.Skills[skill].featList.includes(v.featId))){
+                clone.children[0].classList.add("not-active")
+                console.log(skill)
+                console.log(Character.Feats)
+        }
+            
         clone.querySelector("input").checked = false;
         Character.Skills[skill].SetupEventListener(clone.querySelector("input"))
 

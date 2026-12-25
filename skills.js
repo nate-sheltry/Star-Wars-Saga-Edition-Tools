@@ -32,7 +32,8 @@ export class Skill{
     Update(){
         const cont = this.value_element.parentElement.parentElement;
         if(!this.#isValidSkill(Character.Class.classId, Character.Feats.getFeats())){
-            if(!Character.Feats.getFeats().includes(Generate.SkillTrainingId(this.skillId))){
+            console.log(this.skillId)
+            if(!Character.Feats.getFeats().some(v => v.featId == Generate.SkillTrainingId(this.skillId))){
                 cont.classList.add("not-active")
                 this.untagSkill();
             }
@@ -54,7 +55,7 @@ export class Skill{
 
     #isValidSkill(_class, _feats){
         return this.classList.includes(_class) ||
-            _feats.some(v => this.featList.includes(v));
+            _feats.some(v => this.featList.includes(v.featId));
     }
 
     untagSkill(){
