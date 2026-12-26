@@ -28,7 +28,7 @@
                     </select>
                 </div>
             </div>
-            <div>
+            <div class="class-species-section">
                 <div class="cc-section">
                     <p class="stat-name">Class</p>
                     <select id="classes">
@@ -39,14 +39,16 @@
                     <select id="species">
                     </select>
                 </div>
+            </div>
+            <div>
                 <div class="feat-section">
-                    <!-- <div class="total-feat-points cc-section">
+                    <div class="total-feat-points cc-section">
                         <p class="stat-name">Remaining Feats</p>
                         <span class="value">0</span>
-                    </div> -->
+                    </div>
                     <div class="cc-section">
                         <p class="stat-name">Feats</p>
-                        <!-- <button id="add-feat">Add Feat+</button> -->
+                        <button id="change-feats">Change Feats</button>
                     </div>
                     <p id="feats-list"></p>
                 </div>
@@ -126,6 +128,29 @@
                 <div class="selector-actions">
                     <button class="selector-exit">Exit</button>
                     <button class="selector-confirm">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </template>
+    <template id="feat_selection">
+        <div class="selector-container">
+            <div class="bg-darken">
+            </div>
+            <div class="selector-menu">
+                <h2 class="menu-title">Feats</h2>
+                <div class="feat-selector-body">
+                    <div class="total-feat-points cc-section">
+                        <p class="stat-name">Remaining Feats</p>
+                        <span class="value">0</span>
+                    </div>
+                    <div class="selector-info">
+                        <ul></ul>
+                    </div>
+                    <div class="feats-view">
+                    </div>
+                </div>
+                <div class="selector-actions">
+                    <button class="selector-exit">Exit</button>
                 </div>
             </div>
         </div>

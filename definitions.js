@@ -157,7 +157,6 @@ export const FEATS = new Enum({
     WEAPON_SIMPLE:"Weapon Proficiency (Simple Weapons)",
     WEAPON_PISTOLS:"Weapon Proficiency (Pistols)",
     WEAPON_RIFLES:"Weapon Proficiency (Rifles)",
-    WEAPON_LIGHTSABER:"Weapon Proficiency (Lightsaber)",
     WEAPON_HEAVY: "Weapon Proficiency (Heavy Weapons)",
     INTUITIVE_INITIATIVE: `Intuitive Initiative`,
     EXPERT_PILOT: "Expert Pilot",
@@ -185,4 +184,26 @@ export const FEATS = new Enum({
     WARRIORS_AWARENESS: "Warrior's Awareness",
     DUTY_BOUND: "Duty Bound",
     INSPIRED: "Inspired",
+})
+
+export const REQUIREMENTS = new Enum({
+    ATTRIBUTE: "Attribute",
+    CLASS_ATTRIBUTE: "ClassAttribute",
+    SKILL_VALUE: "SkillValue",
+    SKILL_TAGGED: "SkillTagged",
+    HAS_FEAT: "HasFeat",
+    SPECIES_ATTRIBUTE:"SpeciesAttribute"
+})
+export const WEAPON_GROUPS = new Enum({
+    SIMPLE_WEAPONS: "Simple Weapons",
+    PISTOLS:"Pistols",
+    RIFLES:"Rifles",
+    ADVANCED_MELEE:"Advanced Melee Weapons",
+    HEAVY:"Heavy Weapons",
+    LIGHTSABERS: "Lightsaber"
+})
+export const ARMOR_GROUPS = new Enum({
+    LIGHT: "Light",
+    MEDIUM: "Medium",
+    HEAVY: "Heavy"
 })

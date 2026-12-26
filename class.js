@@ -128,12 +128,17 @@ export class Class{
         this.hitDie = Class.getHitDie(_classId);
         this.hpBonus = Class.getHpBonus(_classId);
         this.fpBonus = Class.getFpBonus(_classId);
+        this.featFpBonus = 0;
+        this.featHpBonus = 0;
         this.startingFeats = Class.getStartingFeats(_classId);
         this.credits = Class.getCredits(_classId);
         this.SkillPointsBonus = Class.getSkillBonus(_classId);
         this.ClassFortBonus = Class.getFortBonus(_classId);
         this.ClassWillBonus = Class.getWillBonus(_classId);
         this.ClassRefBonus = Class.getRefBonus(_classId);
+        this.FeatFortBonus = 0;
+        this.FeatWillBonus = 0;
+        this.FeatRefBonus = 0;
         this.SpeciesFortBonus = Character.Species.forBonus ?? 0;
         this.SpeciesWillBonus = Character.Species.willBonus ?? 0;
         this.SpeciesRefBonus = Character.Species.refBonus ?? 0;
@@ -147,14 +152,14 @@ export class Class{
     }
 
     hitpoints(){
-        return this.hpBonus + Character.Stats[STATS.CONSTITUTION].Modifier();
+        return this.hpBonus + + this.featHpBonus + Character.Stats[STATS.CONSTITUTION].Modifier();
     }
     forcepoints(){
-        return this.fpBonus;
+        return this.fpBonus + this.featFpBonus;
     }
 
     fortitude(){
-        return this.ClassFortBonus + this.SpeciesFortBonus + 11 + Character.Stats[STATS.CONSTITUTION].Modifier();
+        return this.ClassFortBonus + this.FeatFortBonus + this.SpeciesFortBonus + 11 + Character.Stats[STATS.CONSTITUTION].Modifier();
     }
     reflex(){
         let sizeBonus = 0;
@@ -162,9 +167,9 @@ export class Class{
             case "Small": sizeBonus = 1; break;
             case "Large": sizeBonus = -1; break;
         }
-        return this.ClassRefBonus + this.SpeciesRefBonus + 10 + Character.Stats[STATS.DEXTERITY].Modifier() + sizeBonus;
+        return this.ClassRefBonus + this.FeatRefBonus + this.SpeciesRefBonus + 10 + Character.Stats[STATS.DEXTERITY].Modifier() + sizeBonus;
     }
     will(){
-        return this.ClassWillBonus + this.SpeciesWillBonus + 11 + Character.Stats[STATS.WISDOM].Modifier();
+        return this.ClassWillBonus + this.FeatWillBonus + this.SpeciesWillBonus + 11 + Character.Stats[STATS.WISDOM].Modifier();
     }
 }

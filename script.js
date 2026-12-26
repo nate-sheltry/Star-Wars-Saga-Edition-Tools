@@ -73,15 +73,33 @@ const skill_stat_map = {
 }
 const defenseElements = document.querySelector(".defense-bonuses").querySelectorAll(".value");
 const hpEl = document.querySelector(".hp-container .value");
+const charCreator = document.getElementById("character-creator")
 Stat.initialize(points, 8, 18, 1, increase_map)
 Species.initialize();
 Class.initialize(hpEl, [...defenseElements]);
 Character.Feats = new FeatManager();
 Character.Class = new Class(CLASSES.JEDI);
 Character.Species = new Species(SPECIES.NONE);
-document.addEventListener('DOMContentLoaded', () => {
 
-    const charCreator = document.getElementById("character-creator")
+function addTooltipListeners(el, templates, header, desc, offset={x:0,y:0}){
+    el.addEventListener("mouseenter", (e) => {
+        document.querySelectorAll(".tooltip").forEach(t => t.remove());
+        const tooltip = templates.filter((el, ind, arr) => el.id == "tooltip-container")[0].content.cloneNode(true);
+        tooltip.querySelector("h4").textContent = header;
+        tooltip.querySelector("p").innerHTML = desc;
+        const cont = tooltip.children[0]
+        charCreator.appendChild(tooltip);
+        const rect = cont.getBoundingClientRect();
+        const x = (r => r <= window.innerWidth - rect.width - 10 ? r : (l => l >= 10 ? l : Math.max(10, window.innerWidth - rect.width - 10))(e.clientX - offset.x - rect.width))(e.clientX + 20 + offset.x);
+        const y = (a => a >= 10 ? a : Math.max(10, Math.min(e.clientY + 20 + offset.y, window.innerHeight - rect.height - 10)))(e.clientY - offset.y - rect.height);        cont.style.left = `${x}px`
+        cont.style.top = `${y}px`;
+    })
+    el.addEventListener("mouseleave", (e) =>{
+        document.querySelectorAll(".tooltip").forEach(t => t.remove());
+    })
+}
+
+document.addEventListener('DOMContentLoaded', () => {
     const statsContainer = document.querySelector(".stats-section")
     const skillsContainer = document.querySelector(".skills-section")
     const pointsElement = document.querySelector(".total-points")
@@ -91,7 +109,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const genderSelector = document.querySelector("#gender");
     const nameInput = document.querySelector("#name");
     const featList = document.querySelector("#feats-list")
-    FeatManager.initialize(featList);
+    const featPoints = document.querySelector(".total-feat-points .value")
+    const changeFeatsBtn = document.querySelector("#change-feats")
+    FeatManager.initialize(featList, featPoints);
+    FeatManager.Update();
     Character.Feats.Update();
 
     SPECIES.forEach(_species => {
@@ -170,6 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
             Character.Skills[skill].Update();
         })
         Character.Feats.Update();
+        FeatManager.Update();
         Skill.Update();
         Class.UpdateDefenses();
     })
@@ -229,6 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
             Character.Stats[stat].Update();
         })
         Character.Feats.Update();
+        FeatManager.Update();
         Skill.Update();
         Class.UpdateDefenses();
     })
@@ -245,6 +268,94 @@ document.addEventListener('DOMContentLoaded', () => {
     })
     nameInput.addEventListener("change", (e) => {
         Character.Name = e.target.value;
+    })
+
+    changeFeatsBtn.addEventListener("pointerdown", (e)=>{
+        e.preventDefault();
+        const clone = templates.filter((el, ind, arr) => el.id == "feat_selection")[0]
+            .content.cloneNode(true);
+        const body = clone.querySelector(".selector-info ul");
+        const featPoints = clone.querySelector(".total-feat-points .value");
+        featPoints.textContent = FeatManager.computePoints();
+        const featButtonContain = clone.querySelector(".feats-view")
+        const exit = clone.querySelector(".selector-exit");
+        function updateLiItem(li, f){
+            if(Character.Feats.getFeats().some(x => x.featId == f.featId)){
+                li.classList.add("feat-active");
+                li.classList.remove("not-active");
+            }
+            else if(!f.checkRequirements()){
+                li.classList.add("not-active");
+                li.classList.remove("feat-active");
+            } else {
+                li.classList.remove("not-active");
+                li.classList.remove("feat-active");
+            }
+        }
+        function unselectFeat(f){
+            FeatManager.FeatsSelected -= 1;
+            f.unApply();
+            Character.Feats.otherFeats = Character.Feats.otherFeats.filter(x => x.featId != f.featId);
+            Character.Feats.Update();
+            FeatManager.Update();
+            Skill.Update();
+            Class.UpdateDefenses();
+            featPoints.textContent = FeatManager.computePoints();
+        }
+        Character.Feats.otherFeats.forEach(f => {
+            const btn = document.createElement("button")
+            btn.classList.add("feat-item")
+            btn.textContent = f.featId;
+            featButtonContain.appendChild(btn);
+            btn.addEventListener("click", (e)=>{
+                if(Character.Feats.otherFeats.some(v => v.featId == f.featId)){
+                    unselectFeat(f);
+                    [...document.querySelector(".selector-info ul").querySelectorAll("li")].forEach(item => updateLiItem(item, FeatManager.FeatData[item.textContent]));
+                    btn.remove();                
+                }
+            });
+            addTooltipListeners(btn, templates, f.featId, f.description)
+        })
+        Object.values(FeatManager.FeatData).forEach(f => {
+            const li = document.createElement("li")
+            li.textContent = f;
+            body.appendChild(li)
+            addTooltipListeners(li, templates, f.featId, `${f.description}${f.requirements.length > 0? "<h4>Requirements</h4>" + f.RequirementsString(): ""}`)
+            updateLiItem(li, f)
+            li.addEventListener("click", (e)=>{
+                if(FeatManager.computePoints() > 0 && f.checkRequirements()){
+                    FeatManager.FeatsSelected += 1;
+                    Character.Feats.otherFeats.push(f);
+                    f.apply();
+                    const btn = document.createElement("button");
+                    btn.classList.add("feat-item");btn.textContent = f.featId;
+                    btn.addEventListener("click", (e)=>{
+                        if(Character.Feats.otherFeats.some(v => v.featId == f.featId)){
+                            unselectFeat(f);
+                            [...document.querySelector(".selector-info ul").querySelectorAll("li")].forEach(item => updateLiItem(item, FeatManager.FeatData[item.textContent]));
+                            btn.remove();
+                        }                    })
+                    Character.Feats.Update();
+                    FeatManager.Update();
+                    Skill.Update();
+                    Class.UpdateDefenses();
+                    featPoints.textContent = FeatManager.computePoints();
+                    featButtonContain.appendChild(btn)
+                } else if(Character.Feats.otherFeats.some(v => v.featId == f.featId)){
+                    unselectFeat(f);
+                    [...featButtonContain.children].forEach(btn => {
+                        if(btn.textContent == f.featId)
+                            btn.remove();
+                    })
+                }
+                [...li.parentElement.querySelectorAll("li")].forEach(item => updateLiItem(item, FeatManager.FeatData[item.textContent]))
+            })
+            
+        });
+        exit.addEventListener("click", (e)=>{
+            document.querySelector(".selector-container").remove();
+        })
+        charCreator.appendChild(clone)
     })
 
     const templates = [...document.getElementsByTagName("template")]
@@ -311,6 +422,10 @@ document.addEventListener('DOMContentLoaded', () => {
             alert("Skills not fully allocated")
             return;
         }
+        if (!FeatManager.CheckFeats()){
+            alert("Feat have not been fully allocated.")
+            return;
+        }
         fillPdf();
     })
     async function getToolTips(){
@@ -318,30 +433,9 @@ document.addEventListener('DOMContentLoaded', () => {
             if(!response.ok) return null
             return response.json()
         });
-        console.log(AsyncData)
-        function addListeners(el, header, desc){
-            el.addEventListener("mouseenter", (e) => {
-                document.querySelectorAll(".tooltip").forEach(t => t.remove());
-                const tooltip = templates.filter((el, ind, arr) => el.id == "tooltip-container")[0].content.cloneNode(true);
-                console.log(tooltip.children[0])
-                tooltip.querySelector("h4").textContent = header;
-                tooltip.querySelector("p").textContent = desc;
-                const cont = tooltip.children[0]
-                el.parentElement.parentElement.appendChild(tooltip);
-                const rect = cont.getBoundingClientRect();
-                console.log(rect)
-                const x = Math.max(10, (e.clientX + 20 <= e.clientWidth - rect.width) ? e.clientX + 20 : e.clientX - rect.width)
-                cont.style.left = `${x}px`
-                cont.style.top = `${e.clientY-20- rect.height}px`;
-                console.log(cont.style)
-            })
-            el.addEventListener("mouseleave", (e) =>{
-                document.querySelectorAll(".tooltip").forEach(t => t.remove());
-            })
-        }
-        addListeners(defenseElements[0].parentElement, "Fortitude", AsyncData.Tooltips["Fortitude"])
-        addListeners(defenseElements[1].parentElement, "Reflex", AsyncData.Tooltips["Reflex"])
-        addListeners(defenseElements[2].parentElement, "Will", AsyncData.Tooltips["Will"])
+        addTooltipListeners(defenseElements[0].parentElement,templates, "Fortitude", AsyncData.Tooltips["Fortitude"])
+        addTooltipListeners(defenseElements[1].parentElement,templates, "Reflex", AsyncData.Tooltips["Reflex"])
+        addTooltipListeners(defenseElements[2].parentElement,templates, "Will", AsyncData.Tooltips["Will"])
     }
     getToolTips();
 })

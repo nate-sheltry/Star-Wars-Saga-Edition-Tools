@@ -21,4 +21,7 @@ export class Generate{
     static SkillTrainingId(skill_id){
         return `Skill Training [${skill_id}]`;
     }
+    static WeaponProficiencyId(WeaponId){
+        return `Weapon Proficiency (${WeaponId})`
+    }
 }

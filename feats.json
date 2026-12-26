@@ -1,0 +1,392 @@
+{
+    "Acrobatic Strike":{
+        "Description":"Gain +2 competence bonus on next attack against opponent you Tumble past.",
+        "Requirements":[
+            {"type":"SkillTagged","key":"Acrobatics","condition":true,"value":null}
+        ]
+    },
+    "Armor Proficiency (Light)":{
+        "Description":"No penalty on attacks and no Armor Check Penalty while wearing Light Armor.",
+        "Requirements":[]
+    },
+    "Armor Proficiency (Medium)":{
+        "Description":"No penalty on attacks and no Armor Check Penalty while wearing Medium Armor.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Armor Proficiency (Light)","condition":true,"value":null}
+        ]
+    },
+    "Armor Proficiency (Heavy)":{
+        "Description":"No penalty on attacks and no Armor Check Penalty while wearing Heavy Armor.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Armor Proficiency (Medium)","condition":true,"value":null}
+        ]
+    },
+    "Bantha Rush":{
+        "Description":"Push opponent 1 square after making a successful Melee Attack.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0},
+            {"type":"Attribute","key":"Strength","condition":">","value":12}
+        ]
+    },
+    "Burst Fire":{
+        "Description":"Take a -5 penalty on an Autofire attack to gain +2 dice of damage.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Weapon Proficiency (Heavy)","condition":true,"value":null}
+        ]
+    },
+    "Careful Shot":{
+        "Description":"If you Aim, gain +1 bonus on the attack roll.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":1},
+            {"type":"HasFeat","key":"Point-Blank Shot","condition":true,"value":null}
+        ]
+    },
+    "Charging Fire":{
+        "Description":"Make Ranged Attack at end of a Charge; take a -2 penalty to Reflex Defense.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":3}
+        ]
+    },
+    "Cleave":{
+        "Description":"Extra Melee Attack after dropping target.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Power Attack","condition":true,"value":null},
+            {"type":"Attribute","key":"Strength","condition":">","value":12}
+        ]
+    },
+    "Combat Reflexes":{
+        "Description":"Gain additional Attacks of Opportunity.",
+        "Requirements":[]
+    },
+    "Coordinated Attack":{
+        "Description":"Automatic success with Aid Another Action at Point-Blank Range.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":1}
+        ]
+    },
+    "Crush":{
+        "Description":"Deal Unarmed damage to a Pinned opponent.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Pin","condition":true,"value":null},
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Cybernetic Surgery":{
+        "Description":"Install a Cybernetic Prosthesis onto a living being.",
+        "Requirements":[
+            {"type":"SkillTagged","key":"Treat Injury","condition":true,"value":null}
+        ]
+    },
+    "Deadeye":{
+        "Description":"If you Aim, deal extra damage.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":3},
+            {"type":"HasFeat","key":"Point-Blank Shot","condition":true,"value":null},
+            {"type":"HasFeat","key":"Precise Shot","condition":true,"value":null}
+        ]
+    },
+    "Dodge":{
+        "Description":"Push opponent 1 square after making a successful Melee Attack.",
+        "Requirements":[
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12}
+        ]
+    },
+    "Double Attack":{
+        "Description":"Make an extra attack with chosen weapon during Full Attack, -5 penalty to all attacks.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":6}
+        ]
+    },
+    "Dreadful Rage":{
+        "Description":"Make an extra attack with chosen weapon during Full Attack, -5 penalty to all attacks.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":1},
+            {"type":"HasFeat","key":"Rage","condition":true,"value":null}
+        ]
+    },
+    "Dual Weapon Mastery I":{
+        "Description":"Take a -5 penalty on attacks when attacking with two weapons, or both ends of a Double Weapon.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0},
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12}
+        ]
+    },
+    "Dual Weapon Mastery II":{
+        "Description":"Take a -2 penalty on attacks when attacking with two weapons, or both ends of a Double Weapon.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":5},
+            {"type":"Attribute","key":"Dexterity","condition":">","value":14},
+            {"type":"HasFeat","key":"Dual Weapon Mastery I","condition":true,"value":null}
+        ]
+    },
+    "Dual Weapon Mastery III":{
+        "Description":"Take no penalty on attacks when attacking with two weapons, or both ends of a Double Weapon.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":10},
+            {"type":"Attribute","key":"Dexterity","condition":">","value":16},
+            {"type":"HasFeat","key":"Dual Weapon Mastery II","condition":true,"value":null}
+        ]
+    },
+    "Exotic Weapon Proficiency":{
+        "Description":"Wield an Exotic Weapon without penalty.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Extra Rage":{
+        "Description":"Rage one additional time per day.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Rage","condition":true,"value":null}
+        ]
+    },
+    "Extra Second Wind":{
+        "Description":"Gain an additional Second Wind per day.",
+        "Requirements":[
+            {"type":"SkillTagged","key":"Endurance","condition":true,"value":null}
+        ]
+    },
+    "Far Shot":{
+        "Description":"Range penalties for Short-, Medium-, and Long-ranged attacks are reduced.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Point-Blank Shot","condition":true,"value":null}
+        ]
+    },
+    "Force Boon":{
+        "Description":"Gain three additional Force Points at each level.",
+        "DefenseBonuses": {"fpBonus": 3},
+        "Requirements":[
+            {"type":"HasFeat","key":"Force Sensitivity","condition":true,"value":null}
+        ]
+    },
+    "Force Sensitivity":{
+        "Description":"You can make Use the Force checks and gain access to Force Talents.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Droid","condition":false,"value":null}
+        ]
+    },
+    "Force Training":{
+        "Description":"Learn a number of Force Powers equal to 1 + your Wisdom modifier (minimum 1).",
+        "Requirements":[
+            {"type":"HasFeat","key":"Force Sensitivity","condition":true,"value":null},
+            {"type":"SkillTagged","key":"Use the Force","condition":true,"value":null}
+        ]
+    },
+    "Great Cleave":{
+        "Description":"No limit to Cleave attacks each round.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Power Attack","condition":true,"value":null},
+            {"type":"HasFeat","key":"Cleave","condition":true,"value":null},
+            {"type":"Attribute","key":"Strength","condition":">","value":12},
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":3}
+        ]
+    },
+    "Improved Charge":{
+        "Description":"You can Charge without moving in a straight line.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Dodge","condition":true,"value":null},
+            {"type":"HasFeat","key":"Mobility","condition":true,"value":null},
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12}
+        ]
+    },
+    "Improved Defense":{
+        "Description":"Gain +1 bonus to all Defenses.",
+        "DefenseBonuses":{"will":1,"fort":1,"ref":1},
+        "Requirements":[]
+    },
+    "Improved Disarm":{
+        "Description":"Gain +5 bonus on Melee Attacks to Disarm an opponent.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Melee Defense","condition":true,"value":null},
+            {"type":"Attribute","key":"Intelligence","condition":">","value":12}
+        ]
+    },
+    "Improved Damage Threshold":{
+        "Description":"Damage Threshold increases by 5 points.",
+        "DefenseBonuses":{"threshold":5},
+        "Requirements":[]
+    },
+    "Linguist":{
+        "Description":"Gain bonus Languages equal to 1 + your Intelligence modifier (minimum 1).",
+        "Requirements":[
+            {"type":"Attribute","key":"Intelligence","condition":">","value":12}
+        ]
+    },
+    "Martial Arts I":{
+        "Description":"Increases damage from Unarmed attacks by one die step; gain +1 bonus to Reflex Defense.",
+        "DefenseBonuses":{"will":0,"fort":0,"ref":1},
+        "Requirements":[]
+    },
+    "Martial Arts II":{
+        "Description":"Increases damage from Unarmed attacks by one die step; gain +1 bonus to Reflex Defense.",
+        "DefenseBonuses":{"will":0,"fort":0,"ref":1},
+        "Requirements":[
+            {"type":"HasFeat","key":"Martial Arts I","condition":true,"value":null},
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":2}
+        ]
+    },
+    "Martial Arts III":{
+        "Description":"Increases damage from Unarmed attacks by one die step; gain +1 bonus to Reflex Defense.",
+        "DefenseBonuses":{"will":0,"fort":0,"ref":1},
+        "Requirements":[
+            {"type":"HasFeat","key":"Martial Arts II","condition":true,"value":null},
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":5}
+        ]
+    },
+    "Melee Defense":{
+        "Description":"Trade attack bonus on Melee Attacks for a dodge bonus to Reflex Defense.",
+        "Requirements":[
+            {"type":"Attribute","key":"Intelligence","condition":">","value":12}
+        ]
+    },
+    "Mighty Swing":{
+        "Description":"Spend two Swift Actions to deal extra damage in melee.",
+        "Requirements":[
+            {"type":"Attribute","key":"Strength","condition":">","value":12}
+        ]
+    },
+    "Mobility":{
+        "Description":"Gain +5 dodge bonus to Reflex Defense against some Attacks of Opportunity.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Dodge","condition":true,"value":null},
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12}
+        ]
+    },
+    "Pin":{
+        "Description":"Grappled opponent is Pinned for one round, can't move, and loses its Dexterity bonus to Reflex Defense.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Point-Blank Shot":{
+        "Description":"+1 bonus on Ranged Attacks and damage against foes within Point-Blank Range.",
+        "Requirements":[]
+    },
+    "Power Attack":{
+        "Description":"Trade attack bonus for damage on Melee Attacks (up to your Base Attack Bonus).",
+        "Requirements":[
+            {"type":"Attribute","key":"Strength","condition":">","value":12}
+        ]
+    },
+    "Powerful Charge":{
+        "Description":"Gain +2 bonus on your attack roll while Charging, and deal extra damage.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0},
+            {"type":"SpeciesAttribute","key":"size","condition":true,"value":"Small"}
+        ]
+    },
+    "Precise Shot":{
+        "Description":"No -5 penalty for Attacking into a Melee.",
+        "Requirements":[
+            {"type":"HasFeat","key":"Point-Blank Shot","condition":true,"value":null}
+        ]
+    },
+    "Quick Draw":{
+        "Description":"Draw weapon as a Swift Action.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Rapid Shot":{
+        "Description":"Take a -2 penalty on a Ranged Attack roll to deal +1 die of damage.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Rapid Strike":{
+        "Description":"Take a -2 penalty on a Melee Attack roll to deal +1 die of damage.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Running Attack":{
+        "Description":"Move before and after making an attack.",
+        "Requirements":[
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12}
+        ]
+    },
+    "Shake It Off":{
+        "Description":"Spend two Swift Actions to move +1 step along the Condition Track.",
+        "Requirements":[
+            {"type":"Attribute","key":"Constitution","condition":">","value":12},
+            {"type":"SkillTagged","key":"Endurance","condition":true,"value":null}
+        ]
+    },
+    "Sniper":{
+        "Description":"You ignore \"soft\" Cover when making a Ranged Attack.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":3},
+            {"type":"HasFeat","key":"Point-Blank Shot","condition":true,"value":null},
+            {"type":"HasFeat","key":"Precise Shot","condition":true,"value":null}
+        ]
+    },
+    "Strong in the Force":{
+        "Description":"Roll d8s instead of d6s when you spend a Force Point.",
+        "Requirements":[]
+    },
+    "Surgical Expertise":{
+        "Description":"You can perform Surgery in 10 minutes instead of 1 hour.",
+        "Requirements":[
+            {"type":"SkillTagged","key":"Treat Injury","condition":true,"value":null}
+        ]
+    },
+    "Throw":{
+        "Description":"Throw a Grappled opponent up to 1 square beyond your reach and deal damage.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0},
+            {"type":"HasFeat","key":"Trip","condition":true,"value":null}
+        ]
+    },
+    "Toughness":{
+        "Description":"Gain +1 Hit Point per Character Level.",
+        "DefenseBonuses":{"hpBonus":1},
+        "Requirements":[]
+    },
+    "Trip":{
+        "Description":"Trip an opponent that you've Grappled, knocking it Prone.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Triple Attack":{
+        "Description":"Make second extra attack with chosen weapon during Full Attack, additional -5 penalty to all attacks.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":10},
+            {"type":"HasFeat","key":"Double Attack","condition":true,"value":null}
+        ]
+    },
+    "Triple Crit":{
+        "Description":"Deal triple damage on a Critical Hit.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":7}
+        ]
+    },
+    "Vehicular Combat":{
+        "Description":"Negate one attack per round against the Vehicle you're Piloting.",
+        "Requirements":[
+            {"type":"SkillTagged","key":"Pilot","condition":true,"value":null}
+        ]
+    },
+    "Weapon Finesse":{
+        "Description":"Use Dexterity modifier instead of Strength modifier on attack rolls with Light Melee Weapons and Lightsabers.",
+        "Requirements":[
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":0}
+        ]
+    },
+    "Weapon Focus":{
+        "Description":"+1 bonus on attack rolls with chosen weapon.",
+        "Requirements":[]
+    },
+    "Weapon Proficiency":{
+        "Description":"Ignore -5 penalty on attack rolls with weapons of a particular type.",
+        "Requirements":[]
+    },
+    "Whirlwind Attack":{
+        "Description":"Make one Melee Attack against each opponent within Reach.",
+        "Requirements":[
+            {"type":"Attribute","key":"Dexterity","condition":">","value":12},
+            {"type":"Attribute","key":"Intelligence","condition":">","value":12},
+            {"type":"ClassAttribute","key":"basicAttackBonus","condition":">","value":3},
+            {"type":"HasFeat","key":"Melee Defense","condition":true,"value":null}
+        ]
+    }
+}

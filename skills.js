@@ -88,6 +88,8 @@ export class Skill{
             this.applySkillFeat(Generate.SkillFocusId(this.skillId))
             return true;
         } else if (this.tagged){
+            if(Character.Feats.getFeats().some(x => x.featId.includes(Generate.SkillTrainingId(this.skillId))))
+                return;
             this.untagSkill();
             return true
         }
